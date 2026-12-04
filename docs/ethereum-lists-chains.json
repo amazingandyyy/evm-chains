@@ -5114,6 +5114,11 @@
         "url": "https://scan.coredao.org",
         "icon": "core",
         "standard": "EIP3091"
+      },
+      {
+        "name": "Codex Scan",
+        "url": "https://scan.codex.io/core",
+        "standard": "EIP3091"
       }
     ]
   },
@@ -10653,6 +10658,11 @@
       {
         "name": "Seiscan",
         "url": "https://seiscan.io",
+        "standard": "EIP3091"
+      },
+      {
+        "name": "Codex Scan",
+        "url": "https://scan.codex.io/sei",
         "standard": "EIP3091"
       }
     ]
@@ -24005,6 +24015,11 @@
         "name": "Ronin Block Explorer",
         "url": "https://app.roninchain.com",
         "standard": "EIP3091"
+      },
+      {
+        "name": "Codex Scan",
+        "url": "https://scan.codex.io/ronin",
+        "standard": "EIP3091"
       }
     ]
   },
@@ -25049,6 +25064,26 @@
         "standard": "EIP3091"
       }
     ]
+  },
+  {
+    "name": "Incentium Testnet",
+    "chain": "ICT",
+    "rpc": [
+      "https://evm-testnet.incentium.org"
+    ],
+    "faucets": [
+      "https://faucet.incentium.org"
+    ],
+    "nativeCurrency": {
+      "name": "Incentium",
+      "symbol": "ICT",
+      "decimals": 18
+    },
+    "infoURL": "https://incentium.org",
+    "shortName": "ict-testnet",
+    "chainId": 20261118,
+    "networkId": 20261118,
+    "status": "active"
   },
   {
     "name": "Jellie",
@@ -27135,7 +27170,7 @@
     ]
   },
   {
-    "name": "Memento Testnet",
+    "name": "Memento Testnet 2129 (deprecated)",
     "chain": "Memento",
     "rpc": [
       "https://rpc.memento.zeeve.online"
@@ -27157,7 +27192,8 @@
     "shortName": "memento-testnet",
     "chainId": 2129,
     "networkId": 2129,
-    "explorers": []
+    "explorers": [],
+    "status": "deprecated"
   },
   {
     "name": "B2 Hub Mainnet",
@@ -35782,6 +35818,39 @@
     ]
   },
   {
+    "name": "Alpen",
+    "chain": "alpen",
+    "rpc": [
+      "https://alpen.mainnet.alpen.org"
+    ],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "decimals": 18
+    },
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "infoURL": "https://alpen.org",
+    "shortName": "alpen",
+    "chainId": 29032,
+    "networkId": 29032,
+    "explorers": [
+      {
+        "name": "Alpen Explorer",
+        "url": "https://explorer.mainnet.alpen.org",
+        "icon": "blockscout",
+        "standard": "EIP3091"
+      }
+    ]
+  },
+  {
     "name": "Flachain Mainnet",
     "chain": "FLX",
     "icon": "flacoin",
@@ -42256,7 +42325,8 @@
       "https://pulsechain-rpc.publicnode.com",
       "wss://pulsechain-rpc.publicnode.com",
       "https://rpc-pulsechain.g4mm4.io",
-      "https://rpc.swiftnodes.io/rpc/pulsechain?key=${SWIFTNODES_API_KEY}"
+      "https://rpc.swiftnodes.io/rpc/pulsechain?key=${SWIFTNODES_API_KEY}",
+      "https://builder.pulsonic.cloud/rpc"
     ],
     "icon": "pulsechain",
     "slip44": 60,
@@ -47278,6 +47348,23 @@
     ]
   },
   {
+    "name": "Incentium",
+    "chain": "ICT",
+    "rpc": [
+      "https://evm.incentium.org"
+    ],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "Incentium",
+      "symbol": "ICT",
+      "decimals": 18
+    },
+    "infoURL": "https://incentium.org",
+    "shortName": "ict",
+    "chainId": 428428,
+    "networkId": 428428
+  },
+  {
     "name": "Kinto Testnet",
     "title": "Kinto Testnet",
     "chain": "ETH",
@@ -47841,6 +47928,11 @@
         "name": "MegaETH Blockscout",
         "url": "https://megaeth.blockscout.com",
         "icon": "blockscout",
+        "standard": "EIP3091"
+      },
+      {
+        "name": "Codex Scan",
+        "url": "https://scan.codex.io/mega",
         "standard": "EIP3091"
       }
     ],
@@ -50364,6 +50456,39 @@
         "standard": "none"
       }
     ]
+  },
+  {
+    "name": "DAGREX Mainnet",
+    "chain": "DAGR",
+    "rpc": [],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "DAGREX",
+      "symbol": "DAGR",
+      "decimals": 18
+    },
+    "infoURL": "https://dagrex.net",
+    "shortName": "dagr",
+    "chainId": 4747,
+    "networkId": 4747,
+    "status": "incubating"
+  },
+  {
+    "name": "DAGREX Testnet",
+    "chain": "DAGR",
+    "rpc": [],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "DAGREX Testnet",
+      "symbol": "tDAGR",
+      "decimals": 18
+    },
+    "infoURL": "https://dagrex.net",
+    "shortName": "dagr-testnet",
+    "chainId": 47470,
+    "networkId": 47470,
+    "slip44": 1,
+    "status": "incubating"
   },
   {
     "name": "zkXPLA Testnet",
@@ -53444,7 +53569,7 @@
     ]
   },
   {
-    "name": "Memento Mainnet",
+    "name": "Memento Mainnet (deprecated)",
     "chain": "Memento",
     "rpc": [
       "https://rpc.mementoblockchain.com"
@@ -53464,7 +53589,8 @@
     "shortName": "memento-mainnet",
     "chainId": 51888,
     "networkId": 51888,
-    "explorers": []
+    "explorers": [],
+    "status": "deprecated"
   },
   {
     "name": "EraSwap Mainnet",
@@ -54767,6 +54893,22 @@
         "standard": "EIP3091"
       }
     ]
+  },
+  {
+    "name": "eCEFACHAIN Testnet",
+    "chain": "eCEFA",
+    "rpc": [],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "tECEFA",
+      "symbol": "tECEFA",
+      "decimals": 18
+    },
+    "infoURL": "https://cefa.app",
+    "shortName": "ecefa-testnet",
+    "chainId": 535618,
+    "networkId": 535618,
+    "status": "incubating"
   },
   {
     "name": "OpTrust Mainnet",
@@ -67590,6 +67732,33 @@
     "explorers": []
   },
   {
+    "name": "Lumera",
+    "chain": "LUMERA",
+    "rpc": [
+      "https://evm-rpc.lumera.io"
+    ],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "Lumera",
+      "symbol": "LUME",
+      "decimals": 18
+    },
+    "infoURL": "https://lumera.io",
+    "shortName": "lumera",
+    "chainId": 76857769,
+    "networkId": 76857769,
+    "slip44": 60,
+    "icon": "lumera"
+  },
+  {
     "name": "POA Network Sokol",
     "chain": "POA",
     "rpc": [
@@ -68199,12 +68368,7 @@
         "icon": "valygo",
         "standard": "EIP3091"
       }
-    ],
-    "parent": {
-      "type": "L2",
-      "chain": "eip155-43114",
-      "bridges": []
-    }
+    ]
   },
   {
     "name": "VALYGO NFT",
@@ -68239,12 +68403,7 @@
         "icon": "valygo",
         "standard": "EIP3091"
       }
-    ],
-    "parent": {
-      "type": "L2",
-      "chain": "eip155-43114",
-      "bridges": []
-    }
+    ]
   },
   {
     "name": "GDCC MAINNET",
@@ -68355,6 +68514,22 @@
     "status": "active"
   },
   {
+    "name": "eCEFACHAIN Mainnet",
+    "chain": "eCEFA",
+    "rpc": [],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "eCEFA",
+      "symbol": "eCEFA",
+      "decimals": 18
+    },
+    "infoURL": "https://cefa.app",
+    "shortName": "ecefa",
+    "chainId": 77770,
+    "networkId": 77770,
+    "status": "incubating"
+  },
+  {
     "name": "Toronet Mainnet",
     "chain": "Toronet",
     "icon": "toronet",
@@ -68463,6 +68638,11 @@
       {
         "name": "Zora Network Explorer",
         "url": "https://explorer.zora.energy",
+        "standard": "EIP3091"
+      },
+      {
+        "name": "Codex Scan",
+        "url": "https://scan.codex.io/zora",
         "standard": "EIP3091"
       }
     ]
@@ -71904,6 +72084,11 @@
         "url": "https://blastexplorer.io",
         "icon": "blast",
         "standard": "EIP3091"
+      },
+      {
+        "name": "Codex Scan",
+        "url": "https://scan.codex.io/blast",
+        "standard": "EIP3091"
       }
     ],
     "parent": {
@@ -74512,6 +74697,77 @@
     ]
   },
   {
+    "name": "Azore Mainnet",
+    "chain": "AZE",
+    "rpc": [
+      "https://rpc-mainnet.azore.technology"
+    ],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "Azore",
+      "symbol": "AZE",
+      "decimals": 18
+    },
+    "infoURL": "https://azorescan.com",
+    "shortName": "aze",
+    "chainId": 8800,
+    "networkId": 8800,
+    "icon": "azore",
+    "explorers": [
+      {
+        "name": "Azorescan",
+        "url": "https://azorescan.com",
+        "icon": "azore",
+        "standard": "EIP3091"
+      }
+    ]
+  },
+  {
+    "name": "Azore Testnet Floripa",
+    "chain": "AZE",
+    "rpc": [
+      "https://rpc-testnet.azore.technology"
+    ],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "faucets": [
+      "https://faucet.azorescan.com"
+    ],
+    "nativeCurrency": {
+      "name": "Azore",
+      "symbol": "AZE",
+      "decimals": 18
+    },
+    "infoURL": "https://azorescan.com",
+    "shortName": "aze-floripa",
+    "chainId": 88001,
+    "networkId": 88001,
+    "slip44": 1,
+    "icon": "azore",
+    "explorers": [
+      {
+        "name": "Azorescan Floripa",
+        "url": "https://floripa.azorescan.com",
+        "icon": "azore",
+        "standard": "EIP3091"
+      }
+    ]
+  },
+  {
     "name": "Nautilus Proteus Testnet",
     "chain": "ETH",
     "icon": "nautilus",
@@ -74598,6 +74854,7 @@
   {
     "name": "PLUS Mainnet",
     "chain": "PLUS",
+    "icon": "plus",
     "rpc": [
       "https://rpc.plusmain.net",
       "https://plusmain.net/api/rpc"
@@ -74615,7 +74872,7 @@
     "explorers": [
       {
         "name": "PLUS Explorer",
-        "url": "https://plusmain.net/scan",
+        "url": "https://scan.plusmain.net",
         "standard": "EIP3091"
       }
     ]
@@ -74808,6 +75065,31 @@
     "networkId": 8825
   },
   {
+    "name": "Memento Testnet",
+    "chain": "Memento",
+    "rpc": [],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "Ether",
+      "symbol": "ETH",
+      "decimals": 18
+    },
+    "features": [
+      {
+        "name": "EIP155"
+      }
+    ],
+    "infoURL": "https://mementoblockchain.com",
+    "shortName": "memento-sepolia",
+    "chainId": 88288,
+    "networkId": 88288,
+    "explorers": [],
+    "parent": {
+      "type": "L2",
+      "chain": "eip155-11155111"
+    }
+  },
+  {
     "name": "Hydra Chain Testnet",
     "chain": "HYDRA",
     "rpc": [
@@ -74946,6 +75228,31 @@
         "standard": "EIP3091"
       }
     ]
+  },
+  {
+    "name": "Memento Mainnet",
+    "chain": "Memento",
+    "rpc": [],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "Ether",
+      "symbol": "ETH",
+      "decimals": 18
+    },
+    "features": [
+      {
+        "name": "EIP155"
+      }
+    ],
+    "infoURL": "https://mementoblockchain.com",
+    "shortName": "memento",
+    "chainId": 886229927,
+    "networkId": 886229927,
+    "explorers": [],
+    "parent": {
+      "type": "L2",
+      "chain": "eip155-1"
+    }
   },
   {
     "name": "SuperLumio",
@@ -79982,6 +80289,11 @@
       {
         "name": "Routescan",
         "url": "https://plasmascan.to",
+        "standard": "EIP3091"
+      },
+      {
+        "name": "Codex Scan",
+        "url": "https://scan.codex.io/plasma",
         "standard": "EIP3091"
       }
     ]
