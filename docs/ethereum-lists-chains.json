@@ -2181,6 +2181,26 @@
     "networkId": 1024
   },
   {
+    "name": "MyRx PQC Testnet",
+    "chain": "MRXPQT",
+    "rpc": [
+      "https://pqc-testnet-rpc.myrxwallet.io"
+    ],
+    "faucets": [
+      "https://faucet-testnet.myrxwallet.io"
+    ],
+    "nativeCurrency": {
+      "name": "MyRx PQC Test Token",
+      "symbol": "tMRXPQ",
+      "decimals": 18
+    },
+    "infoURL": "https://myrxwallet.io",
+    "shortName": "myrxpqt",
+    "chainId": 1024087,
+    "networkId": 1024087,
+    "explorers": []
+  },
+  {
     "name": "AlienX Mainnet",
     "chain": "AlienX Mainnet",
     "rpc": [
@@ -9079,6 +9099,35 @@
     "status": "active"
   },
   {
+    "name": "KDAR Network",
+    "chain": "KDAR",
+    "rpc": [
+      "https://rpc.kdartechnologies.io"
+    ],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "KDAR Gold",
+      "symbol": "KDARG",
+      "decimals": 18
+    },
+    "features": [
+      {
+        "name": "EIP155"
+      }
+    ],
+    "infoURL": "https://kdartechnologies.io",
+    "shortName": "kdar",
+    "chainId": 1262764370,
+    "networkId": 1262764370,
+    "explorers": [
+      {
+        "name": "KDAR Network Explorer",
+        "url": "https://scan.kdartechnologies.io",
+        "standard": "EIP3091"
+      }
+    ]
+  },
+  {
     "name": "Factory 127 Mainnet",
     "chain": "FETH",
     "rpc": [],
@@ -15477,6 +15526,22 @@
         }
       ]
     }
+  },
+  {
+    "name": "Qedem",
+    "chain": "QDM",
+    "rpc": [],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "Qedem",
+      "symbol": "QDM",
+      "decimals": 18
+    },
+    "infoURL": "https://qedem.org",
+    "shortName": "qdm",
+    "chainId": 1618033,
+    "networkId": 1618033,
+    "status": "incubating"
   },
   {
     "name": "Eventum Testnet",
@@ -25217,6 +25282,36 @@
     "status": "active"
   },
   {
+    "name": "blocLabs Network",
+    "chain": "BLOC",
+    "rpc": [
+      "https://rpc.bloclabs.io"
+    ],
+    "features": [
+      {
+        "name": "EIP155"
+      }
+    ],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "blocLabs Gas",
+      "symbol": "bGAS",
+      "decimals": 18
+    },
+    "infoURL": "https://bloclabs.io",
+    "shortName": "bloclabs",
+    "chainId": 202612,
+    "networkId": 202612,
+    "explorers": [
+      {
+        "name": "blocLabs Network Explorer",
+        "url": "https://explorer.bloclabs.io",
+        "standard": "none"
+      }
+    ],
+    "status": "incubating"
+  },
+  {
     "name": "Jellie",
     "title": "Twala Testnet Jellie",
     "shortName": "twl-jellie",
@@ -25478,6 +25573,24 @@
     "shortName": "ncfg",
     "chainId": 2032,
     "networkId": 2032
+  },
+  {
+    "name": "MyRx PQC Mainnet",
+    "chain": "MRXPQ",
+    "rpc": [
+      "https://pqc-rpc.myrxwallet.io"
+    ],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "MyRx PQC Token",
+      "symbol": "MRXPQ",
+      "decimals": 18
+    },
+    "infoURL": "https://myrxwallet.io",
+    "shortName": "myrxpq",
+    "chainId": 203204205,
+    "networkId": 203204205,
+    "explorers": []
   },
   {
     "name": "Phala Network",
@@ -39376,7 +39489,9 @@
     "rpc": [
       "https://rpc.virbicoin.com"
     ],
-    "faucets": [],
+    "faucets": [
+      "https://pool.virbicoin.com/faucet"
+    ],
     "nativeCurrency": {
       "name": "VBC",
       "symbol": "VBC",
@@ -39396,6 +39511,35 @@
       }
     ],
     "status": "active"
+  },
+  {
+    "name": "VirBiCoin Testnet",
+    "chain": "VBC",
+    "rpc": [
+      "https://testnet.virbicoin.com/rpc"
+    ],
+    "faucets": [
+      "https://testnet.virbicoin.com/faucet"
+    ],
+    "nativeCurrency": {
+      "name": "Test VBC",
+      "symbol": "tVBC",
+      "decimals": 18
+    },
+    "infoURL": "https://www.virbicoin.com",
+    "shortName": "tvbc",
+    "chainId": 3290,
+    "networkId": 3290,
+    "slip44": 1,
+    "icon": "vbc",
+    "explorers": [
+      {
+        "name": "VirBiCoin Testnet Explorer",
+        "url": "https://testnet.virbicoin.com",
+        "icon": "vbc",
+        "standard": "EIP3091"
+      }
+    ]
   },
   {
     "name": "Zilliqa EVM Isolated Server",
@@ -53269,6 +53413,31 @@
     ]
   },
   {
+    "name": "FrostBit",
+    "title": "FrostBit Mainnet",
+    "chain": "FB",
+    "rpc": [
+      "https://frostbit.io/rpc"
+    ],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "FrostBit",
+      "symbol": "FB",
+      "decimals": 18
+    },
+    "infoURL": "https://frostbit.io",
+    "shortName": "frostbit",
+    "chainId": 51025,
+    "networkId": 51025,
+    "explorers": [
+      {
+        "name": "FrostBit Explorer",
+        "url": "https://frostbit.io",
+        "standard": "none"
+      }
+    ]
+  },
+  {
     "name": "Coordinape Testnet",
     "chain": "Coordinape Testnet",
     "rpc": [
@@ -53946,6 +54115,35 @@
       {
         "name": "xscscan",
         "url": "https://xscscan.pub",
+        "standard": "EIP3091"
+      }
+    ]
+  },
+  {
+    "name": "OYO Network",
+    "chain": "OYO",
+    "rpc": [
+      "https://rpc.oyonetwork.com"
+    ],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "OYO",
+      "symbol": "OYO",
+      "decimals": 18
+    },
+    "features": [
+      {
+        "name": "EIP155"
+      }
+    ],
+    "infoURL": "https://oyonetwork.com",
+    "shortName": "oyo",
+    "chainId": 5200207,
+    "networkId": 5200207,
+    "explorers": [
+      {
+        "name": "Orunmila",
+        "url": "https://scan.oyonetwork.com",
         "standard": "EIP3091"
       }
     ]
@@ -63998,11 +64196,13 @@
     "shortName": "oys",
     "chainId": 69797,
     "networkId": 69797,
+    "icon": "oysbio",
     "status": "active",
     "explorers": [
       {
         "name": "OysBio Explorer",
         "url": "https://explorer.oys.bio",
+        "icon": "oysbio",
         "standard": "EIP3091"
       }
     ]
@@ -64034,12 +64234,14 @@
     "shortName": "oys-test",
     "chainId": 69798,
     "networkId": 69798,
+    "icon": "oysbio",
     "slip44": 1,
     "status": "active",
     "explorers": [
       {
         "name": "OysBio Testnet Explorer",
         "url": "https://explorer-testnet.oys.bio",
+        "icon": "oysbio",
         "standard": "EIP3091"
       }
     ]
@@ -65860,6 +66062,30 @@
         "name": "Eramscan",
         "url": "https://eramscan.com",
         "standard": "EIP3091"
+      }
+    ]
+  },
+  {
+    "name": "Quantum Solution Coin Mainnet",
+    "chain": "QSC",
+    "rpc": [
+      "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev/rpc/mainnet"
+    ],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "Quantum Solution Coin",
+      "symbol": "QSC",
+      "decimals": 18
+    },
+    "infoURL": "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev",
+    "shortName": "qsc",
+    "chainId": 7217,
+    "networkId": 7217,
+    "explorers": [
+      {
+        "name": "Quantum Solution Coin Explorer",
+        "url": "https://quantum-solution-coin-explorer.webmaster-bc8.workers.dev",
+        "standard": "none"
       }
     ]
   },
@@ -68770,6 +68996,31 @@
     ]
   },
   {
+    "name": "ProGamer",
+    "chain": "PGRC",
+    "icon": "pgrc",
+    "rpc": [
+      "https://rpc.pgrcoin.com"
+    ],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "ProGamer",
+      "symbol": "PGRC",
+      "decimals": 18
+    },
+    "infoURL": "https://pgrcoin.com",
+    "shortName": "pgrc",
+    "chainId": 777077,
+    "networkId": 777077,
+    "explorers": [
+      {
+        "name": "ProGamer Explorer",
+        "url": "https://explorer.pgrcoin.com",
+        "standard": "EIP3091"
+      }
+    ]
+  },
+  {
     "name": "Bitrock Testnet",
     "chain": "Bitrock",
     "icon": "bitrock",
@@ -70743,6 +70994,22 @@
     ]
   },
   {
+    "name": "Lemniscate Mainnet",
+    "chain": "LMNS",
+    "icon": "lemniscate",
+    "rpc": [],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "Lemniscate",
+      "symbol": "LMNS",
+      "decimals": 18
+    },
+    "infoURL": "https://lemniscate.network",
+    "shortName": "lmns",
+    "chainId": 800000,
+    "networkId": 800000
+  },
+  {
     "name": "MAKI Chain",
     "chain": "MAKI",
     "rpc": [
@@ -70785,6 +71052,23 @@
         "standard": "EIP3091"
       }
     ]
+  },
+  {
+    "name": "Lemniscate Testnet",
+    "chain": "LMNS",
+    "icon": "lemniscate",
+    "rpc": [],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "Lemniscate Testnet",
+      "symbol": "tLMNS",
+      "decimals": 18
+    },
+    "infoURL": "https://lemniscate.network",
+    "shortName": "lmns-testnet",
+    "chainId": 800008,
+    "networkId": 800008,
+    "status": "incubating"
   },
   {
     "name": "Mumbai",
