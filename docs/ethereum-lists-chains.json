@@ -1942,7 +1942,7 @@
     ]
   },
   {
-    "name": "Creditcoin",
+    "name": "CTC Chain",
     "chain": "CTC",
     "icon": "creditcoin",
     "rpc": [
@@ -1961,7 +1961,7 @@
       "symbol": "CTC",
       "decimals": 18
     },
-    "infoURL": "https://creditcoin.org",
+    "infoURL": "https://ctcchain.org",
     "shortName": "ctc",
     "chainId": 102030,
     "networkId": 102030,
@@ -1976,7 +1976,7 @@
     ]
   },
   {
-    "name": "Creditcoin Testnet",
+    "name": "CTC Chain Testnet",
     "chain": "CTC",
     "icon": "creditcoin",
     "rpc": [
@@ -1995,7 +1995,7 @@
       "symbol": "tCTC",
       "decimals": 18
     },
-    "infoURL": "https://creditcoin.org",
+    "infoURL": "https://ctcchain.org",
     "shortName": "ctctest",
     "chainId": 102031,
     "networkId": 102031,
@@ -2010,7 +2010,7 @@
     ]
   },
   {
-    "name": "Creditcoin Devnet",
+    "name": "CTC Chain Devnet",
     "chain": "CTC",
     "icon": "creditcoin",
     "rpc": [
@@ -2029,7 +2029,7 @@
       "symbol": "devCTC",
       "decimals": 18
     },
-    "infoURL": "https://creditcoin.org",
+    "infoURL": "https://ctcchain.org",
     "shortName": "ctcdev",
     "chainId": 102032,
     "networkId": 102032,
@@ -5874,6 +5874,38 @@
     "chainId": 1140,
     "networkId": 1140,
     "slip44": 1
+  },
+  {
+    "name": "Ulejra Network",
+    "chain": "ULEJRA",
+    "rpc": [
+      "https://rpc.ulejra.org"
+    ],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "Ulejra Network Gas (no value)",
+      "symbol": "ULJGAS",
+      "decimals": 18
+    },
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "infoURL": "https://ulejra.ai",
+    "shortName": "ulejra",
+    "chainId": 11415,
+    "networkId": 11415,
+    "explorers": [
+      {
+        "name": "Ulejra Network Explorer",
+        "url": "https://explorer-new.ulejra.org",
+        "standard": "EIP3091"
+      }
+    ]
   },
   {
     "name": "Shyft Testnet",
@@ -14225,7 +14257,7 @@
     "faucets": [
       "https://faucet.haust.app"
     ],
-    "status": "active",
+    "status": "deprecated",
     "nativeCurrency": {
       "name": "HAUST",
       "symbol": "HAUST",
@@ -14236,14 +14268,6 @@
     "chainId": 1523903251,
     "networkId": 1523903251,
     "icon": "haust",
-    "explorers": [
-      {
-        "name": "Haust Network Testnet Explorer",
-        "url": "https://explorer-testnet.haust.app",
-        "icon": "haust",
-        "standard": "EIP3091"
-      }
-    ],
     "parent": {
       "type": "L2",
       "chain": "eip155-11155111",
@@ -14776,6 +14800,7 @@
     "rpc": [
       "https://rpc-test.haust.network"
     ],
+    "status": "deprecated",
     "faucets": [
       "https://haust-testnet-faucet.eu-north-2.gateway.fm"
     ],
@@ -14789,14 +14814,6 @@
     "chainId": 1570754601,
     "networkId": 1570754601,
     "icon": "haust",
-    "explorers": [
-      {
-        "name": "blockscout",
-        "url": "https://haust-testnet-blockscout.eu-north-2.gateway.fm",
-        "icon": "haust",
-        "standard": "EIP3091"
-      }
-    ],
     "parent": {
       "type": "L2",
       "chain": "eip155-11155111",
@@ -18177,6 +18194,38 @@
     "networkId": 1734,
     "slip44": 1,
     "explorers": [],
+    "status": "incubating"
+  },
+  {
+    "name": "Geode",
+    "chain": "GEODE",
+    "rpc": [],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "GEODE",
+      "symbol": "GEODE",
+      "decimals": 18
+    },
+    "infoURL": "https://geodechain.com",
+    "shortName": "geode",
+    "chainId": 1734700900,
+    "networkId": 1734700900,
+    "status": "incubating"
+  },
+  {
+    "name": "Geode Testnet",
+    "chain": "GEODE",
+    "rpc": [],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "Testnet GEODE",
+      "symbol": "tGEODE",
+      "decimals": 18
+    },
+    "infoURL": "https://geodechain.com",
+    "shortName": "geodet",
+    "chainId": 1734700916,
+    "networkId": 1734700916,
     "status": "incubating"
   },
   {
@@ -25259,7 +25308,7 @@
         "standard": "none"
       }
     ],
-    "status": "incubating"
+    "status": "active"
   },
   {
     "name": "Incentium Testnet",
@@ -43840,6 +43889,50 @@
     "shortName": "lisinski",
     "chainId": 385,
     "networkId": 385
+  },
+  {
+    "name": "Haust Network",
+    "chain": "HAUST",
+    "rpc": [
+      "https://rpc.haust.gateway.fm",
+      "wss://rpc.haust.gateway.fm/ws"
+    ],
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "nativeCurrency": {
+      "name": "Haust",
+      "symbol": "HAUST",
+      "decimals": 18
+    },
+    "infoURL": "https://haust.network/",
+    "shortName": "haust-network",
+    "chainId": 3864,
+    "networkId": 3864,
+    "icon": "haust",
+    "explorers": [
+      {
+        "name": "Haustscan",
+        "url": "https://haustscan.com",
+        "icon": "haust",
+        "standard": "EIP3091"
+      }
+    ],
+    "parent": {
+      "type": "L2",
+      "chain": "eip155-1",
+      "bridges": [
+        {
+          "url": "https://haustbridge.com"
+        }
+      ]
+    }
   },
   {
     "name": "Cronos zkEVM Mainnet",
@@ -79692,10 +79785,9 @@
     "name": "Haust Mainnet",
     "title": "Haust Mainnet",
     "chain": "Haust",
-    "rpc": [
-      "https://haust-network-rpc.eu-north-2.gateway.fm"
-    ],
+    "rpc": [],
     "faucets": [],
+    "status": "deprecated",
     "features": [
       {
         "name": "EIP155"
@@ -79711,14 +79803,6 @@
     "chainId": 938,
     "networkId": 938,
     "icon": "haust",
-    "explorers": [
-      {
-        "name": "blockscout",
-        "url": "https://haust-network-blockscout.eu-north-2.gateway.fm",
-        "icon": "haust",
-        "standard": "EIP3091"
-      }
-    ],
     "parent": {
       "type": "L2",
       "chain": "eip155-1",
