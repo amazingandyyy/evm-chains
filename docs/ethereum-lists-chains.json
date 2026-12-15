@@ -1541,6 +1541,24 @@
     "status": "incubating"
   },
   {
+    "name": "Xitchain Testnet V2",
+    "chain": "XITCOIN",
+    "faucets": [],
+    "rpc": [],
+    "nativeCurrency": {
+      "name": "Xitcoin",
+      "symbol": "XTC",
+      "decimals": 18
+    },
+    "infoURL": "https://xitcoin.com/chain/",
+    "shortName": "xtct-v2",
+    "chainId": 101089,
+    "networkId": 101089,
+    "icon": "xitcoin",
+    "explorers": [],
+    "status": "deprecated"
+  },
+  {
     "name": "Xitchain Testnet",
     "chain": "XITCOIN",
     "faucets": [
@@ -1556,8 +1574,8 @@
     },
     "infoURL": "https://xitcoin.com/chain/",
     "shortName": "xtct",
-    "chainId": 101089,
-    "networkId": 101089,
+    "chainId": 101090,
+    "networkId": 101090,
     "icon": "xitcoin",
     "explorers": [
       {
@@ -12420,6 +12438,44 @@
       }
     ],
     "icon": "bexchain"
+  },
+  {
+    "name": "VFlow",
+    "chain": "VFL",
+    "icon": "vflow",
+    "rpc": [
+      "https://vflow-rpc.zkverify.io",
+      "wss://vflow-rpc.zkverify.io",
+      "https://vflow-rpc.n.dwellir.com",
+      "wss://vflow-rpc.n.dwellir.com",
+      "https://rpc.ankr.com/vflow_mainnet"
+    ],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "zkVerify",
+      "symbol": "VFY",
+      "decimals": 18
+    },
+    "infoURL": "https://zkverify.io",
+    "shortName": "vfl",
+    "chainId": 1408,
+    "networkId": 1408,
+    "explorers": [
+      {
+        "name": "subscan",
+        "url": "https://vflow.subscan.io",
+        "icon": "subscan",
+        "standard": "EIP3091"
+      }
+    ]
   },
   {
     "name": "Zeroth Testnet",
@@ -24687,7 +24743,14 @@
     "infoURL": "https://quantvestrix.io",
     "shortName": "qvtx2",
     "chainId": 20232,
-    "networkId": 20232
+    "networkId": 20232,
+    "explorers": [
+      {
+        "name": "QVTX Scan",
+        "url": "https://rpc.quantvestrix.io/_scan/20232",
+        "standard": "EIP3091"
+      }
+    ]
   },
   {
     "name": "Swan Saturn Testnet",
@@ -30429,20 +30492,11 @@
       "symbol": "ETH",
       "decimals": 18
     },
-    "rpc": [
-      "https://api.sepolia.kroma.network"
-    ],
+    "rpc": [],
     "faucets": [],
     "infoURL": "https://kroma.network",
     "icon": "kroma",
-    "explorers": [
-      {
-        "name": "blockscout",
-        "url": "https://blockscout.sepolia.kroma.network",
-        "icon": "kroma",
-        "standard": "EIP3091"
-      }
-    ],
+    "explorers": [],
     "parent": {
       "type": "L2",
       "chain": "eip155-11155111",
@@ -30451,7 +30505,8 @@
           "url": "https://kroma.network/bridge"
         }
       ]
-    }
+    },
+    "status": "deprecated"
   },
   {
     "name": "Deamchain Testnet",
@@ -32614,10 +32669,7 @@
   {
     "name": "Kroma",
     "chain": "ETH",
-    "rpc": [
-      "https://api.kroma.network",
-      "https://rpc-kroma.rockx.com"
-    ],
+    "rpc": [],
     "faucets": [],
     "nativeCurrency": {
       "name": "Ether",
@@ -32629,14 +32681,7 @@
     "shortName": "kroma",
     "chainId": 255,
     "networkId": 255,
-    "explorers": [
-      {
-        "name": "blockscout",
-        "url": "https://blockscout.kroma.network",
-        "icon": "blockscout",
-        "standard": "EIP3091"
-      }
-    ],
+    "explorers": [],
     "parent": {
       "type": "L2",
       "chain": "eip155-1",
@@ -32645,7 +32690,8 @@
           "url": "https://kroma.network/bridge"
         }
       ]
-    }
+    },
+    "status": "deprecated"
   },
   {
     "name": "Bahamut horizon",
@@ -35245,39 +35291,42 @@
     ]
   },
   {
-    "name": "Boba Network Rinkeby Testnet",
-    "chain": "ETH",
-    "status": "deprecated",
+    "name": "Scar",
+    "chain": "SCAR",
+    "icon": "scar",
+    "status": "active",
     "rpc": [
-      "https://rinkeby.boba.network/"
+      "https://scar.network/rpc",
+      "https://rpc.scar.network/"
     ],
     "faucets": [],
     "nativeCurrency": {
-      "name": "Ether",
-      "symbol": "ETH",
+      "name": "SCAR",
+      "symbol": "SCAR",
       "decimals": 18
     },
-    "infoURL": "https://boba.network",
-    "shortName": "BobaRinkeby",
-    "chainId": 28,
-    "networkId": 28,
-    "slip44": 1,
-    "explorers": [
+    "features": [
       {
-        "name": "Blockscout",
-        "url": "https://blockexplorer.rinkeby.boba.network",
-        "standard": "none"
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
       }
     ],
-    "parent": {
-      "type": "L2",
-      "chain": "eip155-4",
-      "bridges": [
-        {
-          "url": "https://gateway.rinkeby.boba.network"
-        }
-      ]
-    }
+    "infoURL": "https://scar.network/",
+    "shortName": "scar",
+    "chainId": 28,
+    "networkId": 28,
+    "redFlags": [
+      "reusedChainId"
+    ],
+    "explorers": [
+      {
+        "name": "Scar Explorer",
+        "url": "https://explorer.scar.network/chain-28",
+        "standard": "none"
+      }
+    ]
   },
   {
     "name": "zkSync Era Goerli Testnet (deprecated)",
@@ -74330,12 +74379,6 @@
         "standard": "EIP3091"
       },
       {
-        "name": "dexguru",
-        "url": "https://base.dex.guru",
-        "icon": "dexguru",
-        "standard": "EIP3091"
-      },
-      {
         "name": "Codex Scan",
         "url": "https://scan.codex.io/base",
         "standard": "EIP3091"
@@ -75934,7 +75977,14 @@
     "infoURL": "https://quantvestrix.io",
     "shortName": "qvtx",
     "chainId": 8825,
-    "networkId": 8825
+    "networkId": 8825,
+    "explorers": [
+      {
+        "name": "QVTX Scan",
+        "url": "https://rpc.quantvestrix.io/_scan/8825",
+        "standard": "EIP3091"
+      }
+    ]
   },
   {
     "name": "Memento Testnet",
