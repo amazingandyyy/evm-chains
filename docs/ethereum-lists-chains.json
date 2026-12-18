@@ -4128,9 +4128,8 @@
     "icon": "zkevm",
     "explorers": [
       {
-        "name": "blockscout",
-        "url": "https://zkevm.polygonscan.com",
-        "icon": "zkevm",
+        "name": "Codex Scan",
+        "url": "https://scan.codex.io/polygonzkevm",
         "standard": "EIP3091"
       }
     ],
@@ -7475,9 +7474,7 @@
     "rpc": [
       "https://rpc.evm.mirasmanda.uz"
     ],
-    "faucets": [
-      "https://faucet.evm.mirasmanda.uz"
-    ],
+    "faucets": [],
     "nativeCurrency": {
       "name": "Gas",
       "symbol": "GAS",
@@ -7616,9 +7613,7 @@
     "rpc": [
       "https://rpc-uat.evm.mirasmanda.uz"
     ],
-    "faucets": [
-      "https://faucet-uat.evm.mirasmanda.uz"
-    ],
+    "faucets": [],
     "nativeCurrency": {
       "name": "Gas",
       "symbol": "GAS",
@@ -23961,6 +23956,22 @@
     ]
   },
   {
+    "name": "Umbra Mainnet Stealth",
+    "chain": "USM",
+    "rpc": [],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "Ether",
+      "symbol": "ETH",
+      "decimals": 18
+    },
+    "infoURL": "",
+    "shortName": "umbra-mainnet",
+    "chainId": 201400007,
+    "networkId": 201400007,
+    "explorers": []
+  },
+  {
     "name": "Monad Devnet",
     "chain": "MON",
     "icon": "monad",
@@ -26611,6 +26622,22 @@
     "networkId": 208
   },
   {
+    "name": "Umbra stealth testnet",
+    "chain": "UST",
+    "rpc": [],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "Ether",
+      "symbol": "ETH",
+      "decimals": 18
+    },
+    "infoURL": "",
+    "shortName": "umbra-testnet",
+    "chainId": 2080448199,
+    "networkId": 2080448199,
+    "explorers": []
+  },
+  {
     "name": "Altair",
     "chain": "AIR",
     "icon": "altair",
@@ -26989,7 +27016,7 @@
       "decimals": 18
     },
     "infoURL": "https://iem.aah.name",
-    "shortName": "c4ei",
+    "shortName": "ieum",
     "chainId": 21004,
     "networkId": 21004,
     "redFlags": [
@@ -32369,6 +32396,39 @@
     "status": "active"
   },
   {
+    "name": "Ancorex",
+    "chain": "ANCOREX",
+    "rpc": [],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "Ancorex",
+      "symbol": "ANCX",
+      "decimals": 18
+    },
+    "infoURL": "https://ancorex.net",
+    "shortName": "ancorex",
+    "chainId": 2510,
+    "networkId": 2510,
+    "status": "incubating"
+  },
+  {
+    "name": "Ancorex Testnet",
+    "title": "Ancorex Testnet",
+    "chain": "ANCOREX",
+    "rpc": [],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "Ancorex",
+      "symbol": "ANCX",
+      "decimals": 18
+    },
+    "infoURL": "https://ancorex.net",
+    "shortName": "ancorex-testnet",
+    "chainId": 25100,
+    "networkId": 25100,
+    "status": "incubating"
+  },
+  {
     "name": "Karak Goerli",
     "chain": "Karak",
     "icon": "karak",
@@ -35483,6 +35543,36 @@
         "standard": "EIP3091"
       }
     ]
+  },
+  {
+    "name": "Aere Network Testnet",
+    "chain": "AERE",
+    "icon": "aere",
+    "rpc": [
+      "https://testnet-rpc.aere.network",
+      "wss://testnet-rpc.aere.network/ws"
+    ],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "faucets": [
+      "https://aere.network/testnet.html"
+    ],
+    "nativeCurrency": {
+      "name": "Testnet Aere",
+      "symbol": "tAERE",
+      "decimals": 18
+    },
+    "infoURL": "https://aere.network/testnet.html",
+    "shortName": "aere-testnet",
+    "chainId": 28001,
+    "networkId": 28001,
+    "slip44": 1
   },
   {
     "name": "Morph Holesky",
@@ -38962,8 +39052,8 @@
     "slip44": 641,
     "explorers": [
       {
-        "name": "KCC Explorer",
-        "url": "https://explorer.kcc.io/en",
+        "name": "Codex Scan",
+        "url": "https://scan.codex.io/kcs",
         "standard": "EIP3091"
       }
     ]
@@ -55355,7 +55445,8 @@
       "https://scroll-rpc.publicnode.com",
       "wss://scroll-rpc.publicnode.com",
       "https://scroll-rpc.blockreq.com/v1/rpc/public",
-      "https://rpc.swiftnodes.io/rpc/scroll?key=${SWIFTNODES_API_KEY}"
+      "https://rpc.swiftnodes.io/rpc/scroll?key=${SWIFTNODES_API_KEY}",
+      "https://api.blockvectra.com/v1/scroll_mainnet/public"
     ],
     "faucets": [],
     "nativeCurrency": {
@@ -63394,6 +63485,28 @@
     "networkId": 3344
   },
   {
+    "name": "Oppar",
+    "chain": "OPR",
+    "rpc": [
+      "https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app/api/public/rpc"
+    ],
+    "features": [
+      {
+        "name": "EIP155"
+      }
+    ],
+    "faucets": [],
+    "nativeCurrency": {
+      "name": "Oppar",
+      "symbol": "OPR",
+      "decimals": 18
+    },
+    "infoURL": "https://project--3fd3236c-3dd1-4dc0-8690-842109f9fa62.lovable.app",
+    "shortName": "opr",
+    "chainId": 67727,
+    "networkId": 67727
+  },
+  {
     "name": "Compverse Mainnet",
     "chain": "CPV",
     "icon": "compverse",
@@ -68501,6 +68614,41 @@
       {
         "name": "Lamina1 Test Explorer",
         "url": "https://subnets-test.avax.network/lamina1tes",
+        "standard": "EIP3091"
+      }
+    ]
+  },
+  {
+    "name": "KarChain Testnet",
+    "chain": "KRM",
+    "rpc": [
+      "https://84-235-175-36.sslip.io/rpc"
+    ],
+    "faucets": [
+      "https://karchain.vercel.app/#/testnet"
+    ],
+    "nativeCurrency": {
+      "name": "Test KRM",
+      "symbol": "KRM",
+      "decimals": 18
+    },
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "infoURL": "https://karchain.vercel.app",
+    "shortName": "krm-test",
+    "chainId": 7652,
+    "networkId": 7652,
+    "slip44": 1,
+    "explorers": [
+      {
+        "name": "KarChain Explorer",
+        "url": "https://karchain.vercel.app/#/explorer",
         "standard": "EIP3091"
       }
     ]
@@ -76088,6 +76236,34 @@
         "name": "Weber Governance Mainnet Explorer",
         "url": "https://mainnet.myweber.org",
         "icon": "ptt",
+        "standard": "EIP3091"
+      }
+    ]
+  },
+  {
+    "name": "Kubrix Zircon Testnet",
+    "chain": "KBRX",
+    "icon": "kubrix",
+    "rpc": [
+      "https://zircon-rpc.kubrix.network"
+    ],
+    "faucets": [
+      "https://studio.kubrix.network"
+    ],
+    "nativeCurrency": {
+      "name": "Zircon Kubrix",
+      "symbol": "tKBRX",
+      "decimals": 18
+    },
+    "infoURL": "https://kubrix.org",
+    "shortName": "kubrix-zircon",
+    "chainId": 88101,
+    "networkId": 88101,
+    "explorers": [
+      {
+        "name": "KubrixScan Explorer",
+        "url": "https://explorer.kubrix.network",
+        "icon": "kubrix",
         "standard": "EIP3091"
       }
     ]
